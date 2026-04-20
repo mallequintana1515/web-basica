@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Laboratorio de Integración Web</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <h1>Laboratorio de integración web</h1>
+
+        <p>
+            Integración de código, pruebas de visualización y funcionamiento
+        </p>
+
+    </header>
+
+    <nav class="menu">
+
+        <a href="#inicio">Inicio</a>
+        <a href="#informacion">Información</a>
+        <a href="#formulario">Formulario</a>
+
+    </nav>
+
+    <main class="contenedor">
+
+        <section id="inicio" class="tarjeta">
+
+            <h2>Bienvenidos</h2>
+            <p>
+                Esta página fue creada para aprender a integrar HTML, CSS y JavaScript
+                en un proyecto web sencillo, funcional y adaptable.
+            </p>
+
+            <button id="btnMensaje">Haz clic aquí</button>
+
+        </section>
+
+        <section id="informacion" class="tarjeta">
+            <h2>¿Qué vamos a comprobar?</h2>
+
+            <ul>
+                <li>Que HTML, CSS y JavaScript estén bien integrados.</li>
+                <li>Que el botón responda correctamente.</li>
+                <li>Que el formulario valide datos.</li>
+                <li>Que el diseño se adapte a pantallas pequeñas.</li>
+                <li>Que funcione en distintos navegadores.</li>
+            </ul>
+        </section>
+
+        <section id="formulario" class="tarjeta">
+            <h2>Formulario de contacto</h2>
+
+            <form id="miFormulario">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" placeholder="Escribe tu correo">
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+            <p id="mensajeFormulario"></p>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
